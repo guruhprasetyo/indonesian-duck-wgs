@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the articles and this repository."
+title: "Whole-genome sequencing of Indonesian local ducks: analysis code"
+version: 1.0.0
+date-released: 2026-12-12
+license: MIT
+repository-code: "https://github.com/GITHUB_USERNAME/indonesian-duck-wgs"
+authors:
+  - family-names: Prasetyo
+    given-names: Guruh
+    affiliation: "Faculty of Animal Science and Technology, Universitas Brawijaya, Malang, Indonesia"
+    orcid: "https://orcid.org/0000-0001-7910-9110"
+  - family-names: Natsir
+    given-names: Muhammad Halim
+    affiliation: "Faculty of Animal Science and Technology, Universitas Brawijaya, Malang, Indonesia"
+    orcid: "https://orcid.org/0000-0003-4830-7928"
+  - family-names: Kuswati
+    given-names: Kuswati
+    affiliation: "Faculty of Animal Science and Technology, Universitas Brawijaya, Malang, Indonesia"
+    orcid: "https://orcid.org/0000-0002-0645-5888"
+  - family-names: Wahjuningsih
+    given-names: Sri
+    affiliation: "Faculty of Animal Science and Technology, Universitas Brawijaya, Malang, Indonesia"
+    orcid: "https://orcid.org/0000-0002-0519-9878"
+  - family-names: Hamiyanti
+    given-names: Adelina Ari
+    affiliation: "Faculty of Animal Science and Technology, Universitas Brawijaya, Malang, Indonesia"
+    orcid: "https://orcid.org/0009-0008-5032-6427"
+  - family-names: Ulfah
+    given-names: Maria
+    affiliation: "Department of Biology, IPB University, Bogor, Indonesia"
+    orcid: "https://orcid.org/0000-0003-3389-1359"
+  - family-names: Nurgiartiningsih
+    given-names: Veronica Margareta Ani
+    affiliation: "Faculty of Animal Science and Technology, Universitas Brawijaya, Malang, Indonesia"
+    orcid: "https://orcid.org/0000-0001-6044-260X"

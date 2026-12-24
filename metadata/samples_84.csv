@@ -1,0 +1,85 @@
+ID,Type,Region,Group Label,Country,Breed/Population,Sample Location,Source accession,Original sample alias,Included in analyses (82 birds)
+SRR6323902,Wild,Wild,MALLARD,China,Mallard (wild),,PRJNA419832,MDZ4,yes
+SRR6323905,Wild,Wild,MALLARD,China,Mallard (wild),,PRJNA419832,MDZ7,yes
+SRR6323903,Wild,Wild,MALLARD,China,Mallard (wild),,PRJNA419832,MDZ9,yes
+SRR6323896,Wild,Wild,MALLARD,China,Mallard (wild),,PRJNA419832,MDZ12,yes
+SRR6323895,Wild,Wild,MALLARD,China,Mallard (wild),,PRJNA419832,MDZ11,yes
+SRR3471600,Wild (outgroup),Outgroup,SPOTBILLED,China,Spot-billed duck,,PRJNA315043,banzui_7,yes
+SRR3471598,Wild (outgroup),Outgroup,SPOTBILLED,China,Spot-billed duck,,PRJNA315043,banzui_5,yes
+SRR3471596,Wild (outgroup),Outgroup,SPOTBILLED,China,Spot-billed duck,,PRJNA315043,banzui_3,yes
+SRR3471594,Wild (outgroup),Outgroup,SPOTBILLED,China,Spot-billed duck,,PRJNA315043,banzui_1,yes
+SRR3471595,Wild (outgroup),Outgroup,SPOTBILLED,China,Spot-billed duck,,PRJNA315043,banzui_2,yes
+SRR3471555,Domestic,Commercial,PEKIN,China,Pekin (Beijing duck),,PRJNA315043,beijing_3,yes
+SRR3471572,Domestic,Commercial,PEKIN,China,Pekin (Beijing duck),,PRJNA315043,beijing_20,yes
+SRR3471574,Domestic,Commercial,PEKIN,China,Pekin (Beijing duck),,PRJNA315043,beijing_22,yes
+SRR3471578,Domestic,Commercial,PEKIN,China,Pekin (Beijing duck),,PRJNA315043,beijing_26,yes
+SRR3471566,Domestic,Commercial,PEKIN,China,Pekin (Beijing duck),,PRJNA315043,beijing_14,yes
+SRR10835167,Domestic,Commercial,CHERRYVALLEY,China,Cherry Valley,,PRJNA599025,Y514910,yes
+SRR10835155,Domestic,Commercial,CHERRYVALLEY,China,Cherry Valley,,PRJNA599025,Y514927,yes
+SRR10835156,Domestic,Commercial,CHERRYVALLEY,China,Cherry Valley,,PRJNA599025,Y514925,yes
+SRR10835212,Domestic,Commercial,CHERRYVALLEY,China,Cherry Valley,,PRJNA599025,Y514581,yes
+SRR10835178,Domestic,Commercial,CHERRYVALLEY,China,Cherry Valley,,PRJNA599025,Y514881,yes
+SRR10835160,Domestic,China,SHAOXING,China,Shaoxing,,PRJNA599025,P289315,yes
+SRR10835159,Domestic,China,SHAOXING,China,Shaoxing,,PRJNA599025,P289359,yes
+SRR10835161,Domestic,China,SHAOXING,China,Shaoxing,,PRJNA599025,P289121,yes
+SRR10835158,Domestic,China,SHAOXING,China,Shaoxing,,PRJNA599025,P289362,yes
+SRR10835162,Domestic,China,SHAOXING,China,Shaoxing,,PRJNA599025,P289087,yes
+SRR7091485,Domestic,China,CN_FUJIAN_LAYER,China,Jinding,,PRJNA450892,S49,yes
+SRR7091513,Domestic,China,CN_FUJIAN_LAYER,China,Shanma (Fujian Shan sheldrake),,PRJNA450892,S63,yes
+SRR7091483,Domestic,China,CN_FUJIAN_LAYER,China,Jinding,,PRJNA450892,S47,yes
+SRR7091484,Domestic,China,CN_FUJIAN_LAYER,China,Jinding,,PRJNA450892,S48,yes
+SRR12536559,Domestic,China (Guangxi),GUANGXI,China,Longsheng-Cui duck,,PRJNA658213,LSCD0037,yes
+SRR12536549,Domestic,China (Guangxi),GUANGXI,China,Rongshui-Xiang duck,,PRJNA658213,RSXD0010,yes
+SRR12536609,Domestic,China (Guangxi),GUANGXI,China,Xilin-Ma duck,,PRJNA658213,XLMD0001,yes
+SRR12536586,Domestic,China (Guangxi),GUANGXI,China,Donglan duck,,PRJNA658213,DLD0011,yes
+SRR12536589,Domestic,China (Guangxi),GUANGXI,China,Yulin-Ma duck,,PRJNA658213,YLMD0011,yes
+DRR1096894,Domestic,Taiwan,TSAIYA,Taiwan,Brown Tsaiya (Taiwan),,PRJDB43141,TWD59,yes
+DRR1096874,Domestic,Taiwan,TSAIYA,Taiwan,Brown Tsaiya (Taiwan),,PRJDB43141,TWD39,yes
+DRR1096843,Domestic,Taiwan,TSAIYA,Taiwan,Brown Tsaiya (Taiwan),,PRJDB43141,TWD8,yes
+DRR1096881,Domestic,Taiwan,TSAIYA,Taiwan,Brown Tsaiya (Taiwan),,PRJDB43141,TWD46,yes
+DRR1096871,Domestic,Taiwan,TSAIYA,Taiwan,Brown Tsaiya (Taiwan),,PRJDB43141,TWD36,yes
+CRR135443,Domestic,Mainland Southeast Asia,SEA,Vietnam,Vietnam local duck,Nghe An,CRA002628 (GSA),Vk3,yes
+CRR135442,Domestic,Mainland Southeast Asia,SEA,Vietnam,Vietnam local duck,Lang Son,CRA002628 (GSA),Vb5,yes
+CRR135448,Domestic,Mainland Southeast Asia,SEA,Cambodia,Cambodia local duck,Chhouk,CRA002628 (GSA),C18,yes
+CRR135453,Domestic,Mainland Southeast Asia,SEA,Laos,Laos local duck,Louangnamtha,CRA002628 (GSA),L2,no (high missingness)
+CRR135447,Domestic,Mainland Southeast Asia,SEA,Cambodia,Cambodia local duck,Odor Meanchey,CRA002628 (GSA),C13,yes
+CRR135452,Domestic,Mainland Southeast Asia,SEA,Laos,Laos local duck,Champassak,CRA002628 (GSA),L14,no (high missingness)
+CRR135444,Domestic,Mainland Southeast Asia,SEA,Vietnam,Vietnam local duck,Lang Son,CRA002628 (GSA),Vb3,yes
+CRR135446,Domestic,Mainland Southeast Asia,SEA,Vietnam,Vietnam local duck,Nghe An,CRA002628 (GSA),Vk1,yes
+CRR135445,Domestic,Mainland Southeast Asia,SEA,Vietnam,Vietnam local duck,Lang Son,CRA002628 (GSA),Vb2,yes
+CRR135449,Domestic,Mainland Southeast Asia,SEA,Cambodia,Cambodia local duck,Kampot,CRA002628 (GSA),C7,yes
+CRR135458,Domestic,South Asia,SOUTHASIA,Pakistan,Pakistan local duck,Faisalabad,CRA002628 (GSA),FM-1,yes
+CRR135456,Domestic,South Asia,SOUTHASIA,Pakistan,Pakistan local duck,Faisalabad,CRA002628 (GSA),FF-1,yes
+CRR135454,Domestic,South Asia,SOUTHASIA,Pakistan,Pakistan local duck,Multan,CRA002628 (GSA),F-1,yes
+CRR135457,Domestic,South Asia,SOUTHASIA,Pakistan,Pakistan local duck,Khyber Pakhtunkhwa,CRA002628 (GSA),M-3,yes
+CRR135455,Domestic,South Asia,SOUTHASIA,Pakistan,Pakistan local duck,Peshawar,CRA002628 (GSA),F-2,yes
+CRR135459,Domestic,South Asia,SOUTHASIA,Bangladesh,Bangladesh local duck,,CRA002628 (GSA),MD27,yes
+CRR135460,Domestic,South Asia,SOUTHASIA,Bangladesh,Bangladesh local duck,,CRA002628 (GSA),MB18,yes
+AL1,Domestic,Indonesia,ALABIO,Indonesia,Alabio,"BPTU-HPT Pelaihari (Kementan), Kab. Tanah Laut, Kalimantan Selatan",This study (IND_Duck_MolBreeding),AL1,yes
+AL2,Domestic,Indonesia,ALABIO,Indonesia,Alabio,"BPTU-HPT Pelaihari (Kementan), Kab. Tanah Laut, Kalimantan Selatan",This study (IND_Duck_MolBreeding),AL2,yes
+AL4,Domestic,Indonesia,ALABIO,Indonesia,Alabio,"BPTU-HPT Pelaihari (Kementan), Kab. Tanah Laut, Kalimantan Selatan",This study (IND_Duck_MolBreeding),AL4,yes
+CH1,Domestic,Indonesia,CIHATEUP,Indonesia,Cihateup,"Rajapolah, Kab. Tasikmalaya, Jawa Barat",This study (IND_Duck_MolBreeding),CH1,yes
+CH2,Domestic,Indonesia,CIHATEUP,Indonesia,Cihateup,"Rajapolah, Kab. Tasikmalaya, Jawa Barat",This study (IND_Duck_MolBreeding),CH2,yes
+CH3,Domestic,Indonesia,CIHATEUP,Indonesia,Cihateup,"Rajapolah, Kab. Tasikmalaya, Jawa Barat",This study (IND_Duck_MolBreeding),CH3,yes
+CH5,Domestic,Indonesia,CIHATEUP,Indonesia,Cihateup,"Rajapolah, Kab. Tasikmalaya, Jawa Barat",This study (IND_Duck_MolBreeding),CH5,yes
+CH6,Domestic,Indonesia,CIHATEUP,Indonesia,Cihateup,"Rajapolah, Kab. Tasikmalaya, Jawa Barat",This study (IND_Duck_MolBreeding),CH6,yes
+DB1,Domestic,Indonesia,DEBUNG,Indonesia,Debung,"Blega, Kab. Bangkalan, Jawa Timur (Pulau Madura)",This study (IND_Duck_MolBreeding),DB1,yes
+DB13,Domestic,Indonesia,DEBUNG,Indonesia,Debung,"Blega, Kab. Bangkalan, Jawa Timur (Pulau Madura)",This study (IND_Duck_MolBreeding),DB13,yes
+DB16,Domestic,Indonesia,DEBUNG,Indonesia,Debung,"Blega, Kab. Bangkalan, Jawa Timur (Pulau Madura)",This study (IND_Duck_MolBreeding),DB16,yes
+DB18,Domestic,Indonesia,DEBUNG,Indonesia,Debung,"Blega, Kab. Bangkalan, Jawa Timur (Pulau Madura)",This study (IND_Duck_MolBreeding),DB18,yes
+DB20,Domestic,Indonesia,DEBUNG,Indonesia,Debung,"Blega, Kab. Bangkalan, Jawa Timur (Pulau Madura)",This study (IND_Duck_MolBreeding),DB20,yes
+MD1,Domestic,Indonesia,PATEMON,Indonesia,Patemon,"Tanah Merah, Kab. Bangkalan, Jawa Timur (Pulau Madura)",This study (IND_Duck_MolBreeding),MD1,yes
+MD2,Domestic,Indonesia,PATEMON,Indonesia,Patemon,"Tanah Merah, Kab. Bangkalan, Jawa Timur (Pulau Madura)",This study (IND_Duck_MolBreeding),MD2,yes
+MD3,Domestic,Indonesia,PATEMON,Indonesia,Patemon,"Tanah Merah, Kab. Bangkalan, Jawa Timur (Pulau Madura)",This study (IND_Duck_MolBreeding),MD3,yes
+MD4,Domestic,Indonesia,PATEMON,Indonesia,Patemon,"Tanah Merah, Kab. Bangkalan, Jawa Timur (Pulau Madura)",This study (IND_Duck_MolBreeding),MD4,yes
+MD5,Domestic,Indonesia,PATEMON,Indonesia,Patemon,"Tanah Merah, Kab. Bangkalan, Jawa Timur (Pulau Madura)",This study (IND_Duck_MolBreeding),MD5,yes
+MJ1,Domestic,Indonesia,MOJOSARI,Indonesia,Mojosari,"BPTU-HPT Pelaihari (Kementan), Kab. Tanah Laut, Kalimantan Selatan",This study (IND_Duck_MolBreeding),MJ1,yes
+MJ2,Domestic,Indonesia,MOJOSARI,Indonesia,Mojosari,"BPTU-HPT Pelaihari (Kementan), Kab. Tanah Laut, Kalimantan Selatan",This study (IND_Duck_MolBreeding),MJ2,yes
+MJ5,Domestic,Indonesia,MOJOSARI,Indonesia,Mojosari,"BPTU-HPT Pelaihari (Kementan), Kab. Tanah Laut, Kalimantan Selatan",This study (IND_Duck_MolBreeding),MJ5,yes
+MJ6,Domestic,Indonesia,MOJOSARI,Indonesia,Mojosari,"BPTU-HPT Pelaihari (Kementan), Kab. Tanah Laut, Kalimantan Selatan",This study (IND_Duck_MolBreeding),MJ6,yes
+MJ7,Domestic,Indonesia,MOJOSARI,Indonesia,Mojosari,"BPTU-HPT Pelaihari (Kementan), Kab. Tanah Laut, Kalimantan Selatan",This study (IND_Duck_MolBreeding),MJ7,yes
+PMP1,Domestic,Indonesia,PMP,Indonesia,PMP Agrinak,"BPTU-HPT Pelaihari (Kementan), Kab. Tanah Laut, Kalimantan Selatan",This study (IND_Duck_MolBreeding),PMP1,yes
+PMP5,Domestic,Indonesia,PMP,Indonesia,PMP Agrinak,"BPTU-HPT Pelaihari (Kementan), Kab. Tanah Laut, Kalimantan Selatan",This study (IND_Duck_MolBreeding),PMP5,yes
+PMP6,Domestic,Indonesia,PMP,Indonesia,PMP Agrinak,"BPTU-HPT Pelaihari (Kementan), Kab. Tanah Laut, Kalimantan Selatan",This study (IND_Duck_MolBreeding),PMP6,yes
+PMP7,Domestic,Indonesia,PMP,Indonesia,PMP Agrinak,"BPTU-HPT Pelaihari (Kementan), Kab. Tanah Laut, Kalimantan Selatan",This study (IND_Duck_MolBreeding),PMP7,yes
+PMP8,Domestic,Indonesia,PMP,Indonesia,PMP Agrinak,"BPTU-HPT Pelaihari (Kementan), Kab. Tanah Laut, Kalimantan Selatan",This study (IND_Duck_MolBreeding),PMP8,yes

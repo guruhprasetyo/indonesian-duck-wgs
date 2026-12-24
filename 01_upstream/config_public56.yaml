@@ -1,0 +1,17 @@
+# Snakemake config for the population_variant_calling workflow (https://github.com/rinaldi-rpy/population_variant_calling)
+# Used for the 56 public samples: trimming (fastp) -> mapping (bwa-mem2 + samblaster) -> BAM -> Qualimap.
+# The 28 Indonesian birds were mapped earlier with the same workflow; their BAMs are used directly in freebayes_84.sh.
+# Paths are those of our server; adapt them to your system.
+OUTDIR: "/path/to/work/DUCK_ASIA_WGS/04_variant_calling/"
+
+ASSEMBLY: "/path/to/work/PekinDuck_T2T/GCF_047663525.1_IASCAAS_PekinDuck_T2T_genomic.fna"
+
+GFF_FILE: "/path/to/work/PekinDuck_T2T/GCF_047663525.1_IASCAAS_PekinDuck_T2T_genomic.gff"
+
+PREFIX: "DUCK_ASIA_PUBLIC56"
+
+NUM_CHRS: 41
+
+PATHS_WITH_FILES:
+  # folder with symbolic links to the completely downloaded FASTQ files
+  Public_ducks: "/path/to/work/DUCK_ASIA_WGS/ready_fastq"
